@@ -1,4 +1,5 @@
 using System;
+using System.Reflection;
 using Verse;
 using RimWorld;
 using HarmonyLib;
@@ -21,7 +22,7 @@ namespace LWM.DeepStorage {
                 Settings.multiplayerIsActive = true;
 
             // Apply the general patch set after settings initialization.
-            harmony.PatchAll();
+            harmony.PatchAll(Assembly.GetExecutingAssembly());
         }
 
         public static void RemoveAnyMultipleCompProps()
