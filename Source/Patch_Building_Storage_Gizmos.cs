@@ -105,13 +105,13 @@ namespace LWM.DeepStorage
                     && instructions[i + 1].opcode == OpCodes.Callvirt
                     && instructions[i + 1].OperandIs(get_NumSelected))
                 {
-                    skipGizmosLabel = (Label)instructions[i + 3].operand;
-                    if (skipGizmosLabel == null)
+                    if (!(instructions[i + 3].operand is Label))
                     {
                         Log.Error("Transpiler failed to find label");
                         yield return instructions[i];
                         continue;
                     }
+                    skipGizmosLabel = (Label)instructions[i + 3].operand;
 
                     found1 = true;
                     if (cutoffBuildingStorageGizmos < 1) // we want to skip this ENTIRE SECTION
