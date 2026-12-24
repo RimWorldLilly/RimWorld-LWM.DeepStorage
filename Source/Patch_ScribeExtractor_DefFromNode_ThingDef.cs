@@ -12,7 +12,7 @@ namespace LWM.DeepStorage
         [ThreadStatic] private static int activeDepth;
         [ThreadStatic] private static HashSet<string> reportedMissingDefs;
 
-        private static bool IsActive => activeDepth > 0;
+        internal static bool IsActive => activeDepth > 0;
 
         internal static IDisposable Enter<T>() where T : class
         {
