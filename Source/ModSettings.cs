@@ -835,7 +835,10 @@ namespace LWM.DeepStorage
             if (tooltip=="")
                 ls.Label(label);
             else
-                ls.Label(label,-1,tooltip);
+            {
+                TaggedString taggedLabel = label;
+                ls.Label(taggedLabel, -1f, tooltip);
+            }
             var enumValues = Enum.GetValues(val.GetType());
             int i=0;
             foreach (T x in enumValues) {
