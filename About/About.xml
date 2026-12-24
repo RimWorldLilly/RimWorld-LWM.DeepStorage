@@ -30,12 +30,15 @@ LWM's Deep Storage는 한 칸에 여러 아이템 스택을 보관할 수 있는
 [English]
 LWM's Deep Storage adds storage buildings that can hold multiple item stacks per cell. Compatible storage units can have individually configured storage rules.
 
-[상세 문서 / Documentation]
+More details:
 한국어: https://github.com/RimWorldLilly/RimWorld-LWM.DeepStorage/blob/master/README.ko.md
 English: https://github.com/RimWorldLilly/RimWorld-LWM.DeepStorage/blob/master/README.en.md
 繁體中文: https://github.com/RimWorldLilly/RimWorld-LWM.DeepStorage/blob/master/README.zh-TW.md
 Français: https://github.com/RimWorldLilly/RimWorld-LWM.DeepStorage/blob/master/README.fr.md
 Deutsch: https://github.com/RimWorldLilly/RimWorld-LWM.DeepStorage/blob/master/README.de.md
-Русский: https://github.com/RimWorldLilly/RimWorld-LWM.DeepStorage/blob/master/README.ru.md]]></description>
+Русский: https://github.com/RimWorldLilly/RimWorld-LWM.DeepStorage/blob/master/README.ru.md
+
+Source code:
+https://github.com/RimWorldLilly/RimWorld-LWM.DeepStorage/tree/master/Source]]></description>
   <url>https://github.com/RimWorldLilly/RimWorld-LWM.DeepStorage</url>
 </ModMetaData>
