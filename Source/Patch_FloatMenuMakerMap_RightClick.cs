@@ -112,13 +112,6 @@ namespace LWM.DeepStorage
                 .CreateDelegate(typeof(Action<,,>).MakeGenericType(typeof(Vector3), typeof(Pawn), typeof(List<FloatMenuOption>)));
 
             return true;
-            Utils.Warn(RightClickMenu, "Loading AddHumanlikeOrders menu code: "
-                       +Settings.useDeepStorageRightClickLogic);
-
-
-
-
-            return Settings.useDeepStorageRightClickLogic;
         }
         [HarmonyPriority(Priority.First)]
         public static bool Prefix(Vector3 clickPos, Pawn pawn, List<FloatMenuOption> opts) {
