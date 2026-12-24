@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest>
+  <identifier>LWM'sDeepStorage</identifier>
+  <version>1.5.527</version>
+  <loadBefore>
+    <li>PickUpAndHaul</li>
+  </loadBefore>
+  <manifestUri>https://raw.githubusercontent.com/RimWorldLilly/RimWorld-LWM.DeepStorage/master/About/Manifest.xml</manifestUri>
+  <downloadUri>https://github.com/RimWorldLilly/RimWorld-LWM.DeepStorage/releases/latest</downloadUri>
+</Manifest>

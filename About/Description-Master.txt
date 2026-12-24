@@ -1,0 +1,29 @@
+[h1]LWM's Deep Storage[/h1]
+
+A multi-stack storage solution for RimWorld 1.7. Storage buildings such as shelves, medicine cabinets, food trays, baskets, clothing racks, weapon lockers and pallets can hold multiple item stacks per cell.
+
+The mod can also apply Deep Storage behavior to compatible vanilla and modded storage buildings. Optional per-unit settings let you customize the allowed items, stack and mass limits, content display, overlay and storage priority.
+
+[h2]Requirements[/h2]
+[list]
+[*] RimWorld 1.7
+[*] Harmony 3.0 (Workshop ID: 2009463077)
+[/list]
+
+HugsLib is not required to play.
+
+[h2]Documentation[/h2]
+[list]
+[*] 한국어: https://github.com/RimWorldLilly/RimWorld-LWM.DeepStorage/blob/master/README.ko.md
+[*] English: https://github.com/RimWorldLilly/RimWorld-LWM.DeepStorage/blob/master/README.en.md
+[*] 繁體中文: https://github.com/RimWorldLilly/RimWorld-LWM.DeepStorage/blob/master/README.zh-TW.md
+[*] Français: https://github.com/RimWorldLilly/RimWorld-LWM.DeepStorage/blob/master/README.fr.md
+[*] Deutsch: https://github.com/RimWorldLilly/RimWorld-LWM.DeepStorage/blob/master/README.de.md
+[*] Русский: https://github.com/RimWorldLilly/RimWorld-LWM.DeepStorage/blob/master/README.ru.md
+[/list]
+
+Source code:
+https://github.com/RimWorldLilly/RimWorld-LWM.DeepStorage
+
+[h2]Credits and license[/h2]
+Original mod and main code by Little White Mouse. Some storage graphics are used with permission from Skullywag. Weapons cabinet and locker graphics by sumghai. See the repository license and per-asset license files for copyright details.
