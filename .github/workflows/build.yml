@@ -13,7 +13,7 @@ permissions:
 
 concurrency:
   group: deep-storage-build-${{ github.ref }}
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   build:
@@ -80,4 +80,27 @@ jobs:
           if ($LASTEXITCODE -ne 0) {
             throw "Could not commit the compiled mod assembly."
           }
+
+          # Another push may arrive while this build is running. Never publish
+          # an assembly built from an older source commit over a newer branch.
+          git fetch origin "$env:GITHUB_REF_NAME"
+          if ($LASTEXITCODE -ne 0) {
+            throw "Could not fetch the latest branch before publishing the assembly."
+          }
+          $builtSourceHead = (git rev-parse "HEAD^").Trim()
+          $remoteSourceHead = (git rev-parse "FETCH_HEAD").Trim()
+          if ($remoteSourceHead -ne $builtSourceHead) {
+            Write-Host "A newer source commit exists. Skipping this stale assembly; its own workflow run will build the latest source."
+            exit 0
+          }
+
           git push origin "HEAD:$env:GITHUB_REF_NAME"
+          if ($LASTEXITCODE -ne 0) {
+            git fetch origin "$env:GITHUB_REF_NAME"
+            $latestRemoteHead = (git rev-parse "FETCH_HEAD").Trim()
+            if ($latestRemoteHead -ne $builtSourceHead) {
+              Write-Host "The branch advanced during publication. Skipping this stale assembly."
+              exit 0
+            }
+            throw "Could not push the compiled mod assembly."
+          }
