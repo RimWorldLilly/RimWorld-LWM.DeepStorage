@@ -3,7 +3,7 @@
   <name>LWM's Deep Storage</name>
   <author>Little White Mouse</author>
   <packageId>LWM.DeepStorage</packageId>
-  <modVersion>1.5.527</modVersion>
+  <modVersion>1.5.528</modVersion>
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
@@ -39,6 +39,22 @@ Deutsch: https://github.com/RimWorldLilly/RimWorld-LWM.DeepStorage/blob/master/R
 Русский: https://github.com/RimWorldLilly/RimWorld-LWM.DeepStorage/blob/master/README.ru.md
 
 Source code:
-https://github.com/RimWorldLilly/RimWorld-LWM.DeepStorage/tree/master/Source]]></description>
+https://github.com/RimWorldLilly/RimWorld-LWM.DeepStorage/tree/master/Source
+
+[원작 및 라이선스]
+원작자: Little White Mouse (LWM)
+원작 저장소: https://github.com/lilwhitemouse/RimWorld-LWM.DeepStorage
+원작 라이선스: GNU General Public License v3.0 (LICENSE)
+Lilly Edition: 원작 코드를 기반으로 한 RimWorld 1.7 유지보수 포크이며, 원작 GPLv3 및 저작자 표시를 유지합니다.
+제3자 구성요소: 별도 라이선스가 포함된 리소스(예: Textures/OtherMods/RimFridge/LICENSE.txt)는 해당 별도 고지를 따릅니다.
+라이선스 전문: https://github.com/RimWorldLilly/RimWorld-LWM.DeepStorage/blob/master/LICENSE
+
+[Original Work & License]
+Original author: Little White Mouse (LWM)
+Original repository: https://github.com/lilwhitemouse/RimWorld-LWM.DeepStorage
+Original license: GNU General Public License v3.0 (LICENSE)
+Lilly Edition: A RimWorld 1.7 maintenance fork based on the original code; the upstream GPLv3 license and attribution are retained.
+Third-party components: resources with separate license files (for example, Textures/OtherMods/RimFridge/LICENSE.txt) remain under their own notices.
+Full license text: https://github.com/RimWorldLilly/RimWorld-LWM.DeepStorage/blob/master/LICENSE]]></description>
   <url>https://github.com/RimWorldLilly/RimWorld-LWM.DeepStorage</url>
 </ModMetaData>
