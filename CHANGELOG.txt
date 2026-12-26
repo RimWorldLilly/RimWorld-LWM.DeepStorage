@@ -1,3 +1,6 @@
+v1.5.529
+- [About] 원작 대비 RimWorld 1.7 포팅, Harmony 의존성, 빌드 체계 및 저장 필터 복구 변경 사항을 한국어와 영어로 명시
+
 v1.5.528
 - [문서/About] 원작자 Little White Mouse, 원작 GPLv3 및 RimFridge 별도 라이선스 구성요소를 명시
 
